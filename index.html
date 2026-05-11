@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-book-open logo-icon"></i>
+            <h1> Book Haven</h1>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="arrivals.html">Arrivals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+
+        <div class="nav_right">
+            <input type="text" id="searchInput" placeholder="Search books...">
+            <i class="fa-solid fa-heart"></i>
+            <a href="cart.html" style="color:var(--text); font-size:18px; text-decoration:none;"><i
+                    class="fa-solid fa-cart-shopping"></i></a>
+            <button id="darkModeBtn" onclick="toggleDark()">🌙</button>
+        </div>
+    </nav>
+
+    <section id="Home">
+        <div class="main">
+
+            <div class="main_tag">
+                <h1> WELCOME TO<br><span class="italic_title">Book Haven</span></h1>
+                <p class="fancy_caption">Where every page takes you somewhere new</p>
+                <a href="featured.html" class="main_btn">Shop Now</a>
+            </div>
+
+            <div class="main_img">
+                <img src="image/table.png" alt="Books">
+            </div>
+
+        </div>
+    </section>
+
+    <div class="services">
+        <div class="services_box">
+
+            <div class="services_card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Fast Delivery</h3>
+                <p>Get your books delivered to your door quickly and safely.</p>
+            </div>
+
+            <div class="services_card">
+                <i class="fa-solid fa-headset"></i>
+                <h3>24 x 7 Support</h3>
+                <p>We are always here to help you anytime, day or night.</p>
+            </div>
+
+            <div class="services_card">
+                <i class="fa-solid fa-tag"></i>
+                <h3>Best Deals</h3>
+                <p>Enjoy the best prices and exclusive offers on top books.</p>
+            </div>
+
+            <div class="services_card">
+                <i class="fa-solid fa-lock"></i>
+                <h3>Secure Payment</h3>
+                <p>Your payment information is always safe with us.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_main">
+            <div class="tag">
+                <img src="image/logo.png" alt="Book Haven">
+                <p>Your favorite destination for books of all kinds.</p>
+            </div>
+            <div class="tag">
+                <h1>Quick Links</h1>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="featured.html">Featured</a>
+                <a href="arrivals.html">Arrivals</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div class="tag">
+                <h1>Contact Info</h1>
+                <a href="#"><i class="fa-solid fa-phone"></i> +20 100 000 0000</a>
+                <a href="#"><i class="fa-solid fa-envelope"></i> bookhaven@gmail.com</a>
+            </div>
+            <div class="tag">
+                <h1>Follow Us</h1>
+                <div class="social_link">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+            <div class="tag">
+                <h1>Newsletter</h1>
+                <div class="search_bar">
+                    <input type="text" placeholder="Your email here">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <p class="end">Book Haven &copy; 2024</p>
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()" style="display:none; position:fixed; bottom:30px; right:30px; 
+    z-index:999; border:none; border-radius:50%; width:45px; height:45px; 
+    font-size:20px; cursor:pointer; background-color:#b48a6e; color:white;">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

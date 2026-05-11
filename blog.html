@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-book-open logo-icon"></i>
+            <h1> Book Haven</h1>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="arrivals.html">Arrivals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+
+        <div class="nav_right">
+            <input type="text" id="searchInput" placeholder="Search books...">
+            <i class="fa-solid fa-heart"></i>
+            <a href="cart.html" style="color:var(--text); font-size:18px; text-decoration:none;"><i
+                    class="fa-solid fa-cart-shopping"></i></a>
+            <button id="darkModeBtn" onclick="toggleDark()">🌙</button>
+        </div>
+    </nav>
+
+    <div class="blog">
+        <h1>Our Blog</h1>
+        <div class="blog_box">
+
+            <div class="blog_card">
+                <div class="blog_img">
+                    <img src="image/blog_1.jpg" alt="Blog 1">
+                </div>
+                <div class="blog_tag">
+                    <h2>Top 10 Books to Read This Summer</h2>
+                    <p>
+                        Looking for your next great read? We have handpicked the top 10 books
+                        that will keep you hooked all summer long. From thrilling mysteries to
+                        heartwarming romances, there is something for everyone.
+                    </p>
+                    <div class="blog_icon">
+                        <i class="fa-solid fa-calendar-days"></i> June 12, 2024
+                        <i class="fa-solid fa-heart"></i>
+                        <a href="cart.html" style="color:var(--text); font-size:18px; text-decoration:none;"><i
+                                class="fa-solid fa-cart-shopping"></i></a> 128
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog_card">
+                <div class="blog_img">
+                    <img src="image/blog_2.jpg" alt="Blog 2">
+                </div>
+                <div class="blog_tag">
+                    <h2>How Reading Changes Your Life</h2>
+                    <p>
+                        Reading is one of the most powerful habits you can build. Discover how
+                        just 20 minutes of reading a day can improve your focus, reduce stress,
+                        and expand your knowledge in ways you never imagined.
+                    </p>
+                    <div class="blog_icon">
+                        <i class="fa-solid fa-calendar-days"></i> July 3, 2024
+                        <i class="fa-solid fa-heart"></i>
+                        <a href="cart.html" style="color:var(--text); font-size:18px; text-decoration:none;"><i
+                                class="fa-solid fa-cart-shopping"></i></a> 95
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog_card">
+                <div class="blog_img">
+                    <img src="image/blog_3.jpg" alt="Blog 3">
+                </div>
+                <div class="blog_tag">
+                    <h2>Best Sci-Fi Books of the Decade</h2>
+                    <p>
+                        Science fiction has given us some of the most imaginative stories ever
+                        told. Explore our list of the best sci-fi books of the decade that will
+                        take you to worlds beyond your wildest dreams.
+                    </p>
+                    <div class="blog_icon">
+                        <i class="fa-solid fa-calendar-days"></i> August 18, 2024
+                        <i class="fa-solid fa-heart"></i>
+                        <a href="cart.html" style="color:var(--text); font-size:18px; text-decoration:none;"><i
+                                class="fa-solid fa-cart-shopping"></i></a> 210
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_main">
+            <div class="tag">
+                <img src="image/logo.png" alt="Book Haven">
+                <p>Your favorite destination for books of all kinds.</p>
+            </div>
+            <div class="tag">
+                <h1>Quick Links</h1>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="featured.html">Featured</a>
+                <a href="arrivals.html">Arrivals</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div class="tag">
+                <h1>Contact Info</h1>
+                <a href="#"><i class="fa-solid fa-phone"></i> +20 100 000 0000</a>
+                <a href="#"><i class="fa-solid fa-envelope"></i> bookhaven@gmail.com</a>
+            </div>
+            <div class="tag">
+                <h1>Follow Us</h1>
+                <div class="social_link">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+            <div class="tag">
+                <h1>Newsletter</h1>
+                <div class="search_bar">
+                    <input type="text" placeholder="Your email here">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <p class="end">Book Haven &copy; 2024</p>
+    </footer>
+
+
+    <button id="backToTop" onclick="scrollToTop()" style="display:none; position:fixed; bottom:30px; right:30px; 
+    z-index:999; border:none; border-radius:50%; width:45px; height:45px; 
+    font-size:20px; cursor:pointer; background-color:#b48a6e; color:white;">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

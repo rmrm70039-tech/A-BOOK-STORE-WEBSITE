@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-book-open logo-icon"></i>
+            <h1>Book Haven</h1>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="arrivals.html">Arrivals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+
+        <div class="nav_right">
+            <input type="text" id="searchInput" placeholder="Search books...">
+            <i class="fa-solid fa-heart"></i>
+
+            <div class="cart_nav_icon" onclick="window.location.href='cart.html'">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount"></span>
+            </div>
+
+            <button id="darkModeBtn" onclick="toggleDark()">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="cart_page">
+        <h1>My Cart</h1>
+
+        <div class="cart_wrapper">
+
+            <div class="cart_items_section">
+                <div class="cart_header">
+                    <span>Book</span>
+                    <span>Price</span>
+                    <span>Quantity</span>
+                    <span>Total</span>
+                    <span>Remove</span>
+                </div>
+                <div id="cartItems"></div>
+            </div>
+
+            <div class="cart_summary">
+                <h2>Order Summary</h2>
+                <div class="summary_row">
+                    <span>Subtotal</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <div class="summary_row">
+                    <span>Shipping</span>
+                    <span>Free</span>
+                </div>
+                <div class="summary_row total_row">
+                    <span>Total</span>
+                    <span id="cartFinalTotal">$0.00</span>
+                </div>
+                <button class="checkout_btn" onclick="window.location.href='checkout.html'">Checkout</button>
+                <button class="clear_btn" onclick="clearCart()">Clear Cart</button>
+                <a href="featured.html" class="continue_btn">Continue Shopping</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_main">
+            <div class="tag">
+                <img src="image/logo.png" alt="Book Haven">
+                <p>Your favorite destination for books of all kinds.</p>
+            </div>
+            <div class="tag">
+                <h1>Quick Links</h1>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="featured.html">Featured</a>
+                <a href="arrivals.html">Arrivals</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div class="tag">
+                <h1>Contact Info</h1>
+                <a href="#"><i class="fa-solid fa-phone"></i> +20 100 000 0000</a>
+                <a href="#"><i class="fa-solid fa-envelope"></i> bookhaven@gmail.com</a>
+            </div>
+            <div class="tag">
+                <h1>Follow Us</h1>
+                <div class="social_link">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+            <div class="tag">
+                <h1>Newsletter</h1>
+                <div class="search_bar">
+                    <input type="text" placeholder="Your email here">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <p class="end">Book Haven &copy; 2024</p>
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()" style="display:none; position:fixed; bottom:30px; right:30px; 
+    z-index:999; border:none; border-radius:50%; width:45px; height:45px; 
+    font-size:20px; cursor:pointer; background-color:#b48a6e; color:white;">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+    <script src="cart_script.js"></script>
+</body>
+
+</html>

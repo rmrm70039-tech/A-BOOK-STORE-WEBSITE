@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-book-open logo-icon"></i>
+            <h1> Book Haven</h1>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="arrivals.html">Arrivals</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+
+        <div class="nav_right">
+            <input type="text" id="searchInput" placeholder="Search books...">
+            <i class="fa-solid fa-heart"></i>
+            <a href="cart.html" style="color:var(--text); font-size:18px; text-decoration:none;"><i
+                    class="fa-solid fa-cart-shopping"></i></a>
+            <button id="darkModeBtn" onclick="toggleDark()">🌙</button>
+        </div>
+    </nav>
+
+    <div class="about">
+        <div class="about_image">
+            <img src="image/about.png" alt="About Us">
+        </div>
+        <div class="about_tag">
+            <h1>About Us</h1>
+            <p>
+                Welcome to Book Haven — your ultimate destination for books of all kinds.
+                We believe that every book opens a new world, and we are here to help you
+                find yours. From bestsellers to hidden gems, our collection covers every
+                genre and interest. Our mission is simple: to connect readers with the
+                stories that inspire, educate, and entertain them.
+            </p>
+            <a href="featured.html" class="about_btn">Shop Now</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_main">
+            <div class="tag">
+                <img src="image/logo.png" alt="Book Haven">
+                <p>Your favorite destination for books of all kinds.</p>
+            </div>
+            <div class="tag">
+                <h1>Quick Links</h1>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="featured.html">Featured</a>
+                <a href="arrivals.html">Arrivals</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div class="tag">
+                <h1>Contact Info</h1>
+                <a href="#"><i class="fa-solid fa-phone"></i> +20 100 000 0000</a>
+                <a href="#"><i class="fa-solid fa-envelope"></i> bookhaven@gmail.com</a>
+            </div>
+            <div class="tag">
+                <h1>Follow Us</h1>
+                <div class="social_link">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+            <div class="tag">
+                <h1>Newsletter</h1>
+                <div class="search_bar">
+                    <input type="text" placeholder="Your email here">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <p class="end">Book Haven &copy; 2026</p>
+    </footer>
+
+
+    <button id="backToTop" onclick="scrollToTop()" style="display:none; position:fixed; bottom:30px; right:30px; 
+    z-index:999; border:none; border-radius:50%; width:45px; height:45px; 
+    font-size:20px; cursor:pointer; background-color:#b48a6e; color:white;">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
